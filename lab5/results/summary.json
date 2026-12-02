@@ -1,0 +1,18 @@
+{
+  "samples": 2858,
+  "original_features": 300,
+  "pca_features": 39,
+  "variance": 0.9521660705337193,
+  "sha256": "5d2db017ef0d8cf0e65ed060c9e90399f78eb9f1e3cb63e22ca8c3ef4ba67d52",
+  "best": {
+    "algorithm": "KMeans",
+    "parameters": "{\"n_clusters\": 25}",
+    "clusters": 25,
+    "coverage": 1.0,
+    "silhouette": 0.2373733543382291,
+    "ARI": 0.653323145319202,
+    "NMI": 0.7965003515629203,
+    "seconds": 0.37251130000004196
+  },
+  "seed": 42
+}

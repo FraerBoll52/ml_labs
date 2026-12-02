@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+**/data/
+lab2/data.csv
+lab2/filtered.csv
+*.log
+# Experiment results are intentionally versioned.
