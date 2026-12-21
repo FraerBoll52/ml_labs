@@ -6,7 +6,10 @@
 python lab5/lab5.py
 ```
 
-При первом запуске нужен интернет: архив автоматически скачивается в `data/`.
+Программа читает 2 858 траекторий из [characters.zip](data/characters.zip). Интернет понадобится только для восстановления отсутствующего архива.
+
+B. Williams. [Character Trajectories](https://doi.org/10.24432/C58G7V). UCI Machine Learning Repository, 2006. Архив приведён без изменений по лицензии [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 18 экспериментов, фиксированный seed=42, результаты в `results/`, выводы в [REPORT.md](REPORT.md).
 Отчёт и графики пересоздаются при запуске. Метки классов не участвуют в выборе модели.
 

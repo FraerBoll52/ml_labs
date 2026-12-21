@@ -6,8 +6,15 @@ __pycache__/
 .vscode/
 .ipynb_checkpoints/
 .DS_Store
-**/data/
-lab2/data.csv
-lab2/filtered.csv
+# Keep only the datasets used in the reports.
+**/data/*
+!lab3/data/cup98lrn.zip
+!lab4/data/user_knowledge.zip
+!lab5/data/characters.zip
+!lab6/data/keras/
+lab6/data/keras/*
+!lab6/data/keras/datasets/
+lab6/data/keras/datasets/*
+!lab6/data/keras/datasets/mnist.npz
 *.log
 # Experiment results are intentionally versioned.

@@ -9,7 +9,9 @@ python -m pip install -r requirements.txt
 python lab4.py
 ```
 
-Исходный архив исключён из Git и архива проекта. Для загрузки используйте `python lab4.py --download`. Альтернатива: `python lab4.py --data "C:\путь\Data_User_Modeling_Dataset_Hamdi Tolga KAHRAMAN.xls"`.
+В [user_knowledge.zip](data/user_knowledge.zip) находятся 258 обучающих и 145 тестовых примеров. Распаковывать архив не требуется. Если файл удалён, его можно восстановить командой `python lab4.py --download`.
+
+H. Kahraman, I. Colak, S. Sagiroglu. [User Knowledge Modeling](https://doi.org/10.24432/C5231X). UCI Machine Learning Repository, 2009. Архив приведён без изменений по лицензии [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Что изучаем
 
