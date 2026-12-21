@@ -1,0 +1,11 @@
+{
+  "test_loss": 0.03235539048910141,
+  "test_accuracy": 0.9878000020980835,
+  "seed": 42,
+  "train_count": 54000,
+  "validation_count": 6000,
+  "test_count": 10000,
+  "epochs_run": 8,
+  "best_epoch": 6,
+  "reload_verified": true
+}
